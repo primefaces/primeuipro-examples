@@ -1,0 +1,75 @@
+{
+    "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+    "version": 1,
+    "cli": {
+        "packageManager": "pnpm",
+        "analytics": false
+    },
+    "newProjectRoot": "projects",
+    "projects": {
+        "quickstart": {
+            "projectType": "application",
+            "schematics": {},
+            "root": "",
+            "sourceRoot": "src",
+            "prefix": "app",
+            "architect": {
+                "build": {
+                    "builder": "@angular/build:application",
+                    "options": {
+                        "browser": "src/main.ts",
+                        "index": "src/index.html",
+                        "tsConfig": "tsconfig.app.json",
+                        "assets": [
+                            {
+                                "glob": "**/*",
+                                "input": "public"
+                            }
+                        ],
+                        "styles": [
+                            "@primeui/texteditor-style/style.css",
+                            "@primeui/texteditor-style/themes/primeone.css",
+                            "src/app/components/primeui/texteditor/assets/style/components.css",
+                            "src/styles.css"
+                        ]
+                    },
+                    "configurations": {
+                        "production": {
+                            "budgets": [
+                                {
+                                    "type": "initial",
+                                    "maximumWarning": "2mB",
+                                    "maximumError": "4mB"
+                                },
+                                {
+                                    "type": "anyComponentStyle",
+                                    "maximumWarning": "16kB",
+                                    "maximumError": "32kB"
+                                }
+                            ],
+                            "outputHashing": "all"
+                        },
+                        "development": {
+                            "optimization": false,
+                            "extractLicenses": false,
+                            "sourceMap": true
+                        }
+                    },
+                    "defaultConfiguration": "production"
+                },
+                "serve": {
+                    "builder": "@angular/build:dev-server",
+                    "configurations": {
+                        "production": {
+                            "buildTarget": "quickstart:build:production"
+                        },
+                        "development": {
+                            "buildTarget": "quickstart:build:development"
+                        }
+                    },
+                    "defaultConfiguration": "development"
+                }
+            }
+        }
+    }
+}
