@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@primeui/license-manager':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.1.0
+        version: 1.1.0
       '@primeui/scheduler-style':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       '@primeui/vue-scheduler':
-        specifier: 1.0.0
-        version: 1.0.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.1.0
+        version: 1.1.0(vue@3.5.39(typescript@5.9.3))
       '@primeuix/themes':
         specifier: 3.0.0
         version: 3.0.0
@@ -444,13 +444,6 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
-
-  '@noble/ed25519@2.3.0':
-    resolution: {integrity: sha512-M7dvXL2B92/M7dw9+gzuydL8qn/jiqNHaoR3Q+cb1q1GHV7uwE17WCyFMG+Y+TZb5izcaXk5TdJRrDUxHXL78A==}
-
-  '@noble/hashes@2.2.0':
-    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
-    engines: {node: '>= 20.19.0'}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -1026,22 +1019,22 @@ packages:
   '@primeui/core@1.0.0':
     resolution: {integrity: sha512-3y2Se+duGkvH7ue5OVQc/qJRovgQMK97rWBiDRg1Ms/ShnjiKQSJt+X+GImWhyMk0r95c4ISQzS42fZNbzbZ5g==}
 
-  '@primeui/license-manager@1.0.0':
-    resolution: {integrity: sha512-89J7r8cclEqoHVwjOX1adPcB/blFSocpzuYlzmd+6r0gxzg2Vd4jM54TKXt9/qwAT/kOv4vYnHKZ6hcP2GFtfA==}
+  '@primeui/license-manager@1.1.0':
+    resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/scheduler-core@1.0.0':
-    resolution: {integrity: sha512-DYwLptssAY2V6o7MOf9zCDpSOVv259xPl62qCa89V3TsaCp4IofvIx2Pv7xf1v4vB6ZSG+eB+6DmwTwKhuVl8w==}
+  '@primeui/scheduler-core@1.0.3':
+    resolution: {integrity: sha512-LslUHIhi1TtbzCVJv/mycQl1INA+tyiTSln36wO5H22Q6nJZvgLkxsZx96q/Bqg1LC++zeDGrSIbTmSHGM1YiQ==}
 
-  '@primeui/scheduler-style@1.0.0':
-    resolution: {integrity: sha512-ITJ24pitC/Blg86EBpSZcOETh8wmmXaVqwd5rE/zaANz4LPEWfKy97ny5D1D+YgXJd+QcSXTXn9gg98MyWduLw==}
+  '@primeui/scheduler-style@1.0.1':
+    resolution: {integrity: sha512-STBs1NePh6744G7/3lJijpEU7OFO57JIU+wvh1OmhlY3t6D0w8diy7g6YZ5BSK3CkoVOxCs45teGnULaOc60jw==}
 
-  '@primeui/scheduler-types@1.0.0':
-    resolution: {integrity: sha512-M5ubKx5Q0VKwE6UGTOI7OP511Pc7WWjpR412lnnZwhQ3nfLnE4cg0J5ceX5SjJjxFJNr79aWqZ4T0P89lBxapw==}
+  '@primeui/scheduler-types@1.0.1':
+    resolution: {integrity: sha512-8hJWOSo0J5rYXlsrAvbTBI3CY5zC2H95/wpLUV3sPZaa7N3uKNKDAteCq+/J/3MPP4XK1c6omvKBynmH05Wh0g==}
 
-  '@primeui/vue-scheduler@1.0.0':
-    resolution: {integrity: sha512-TU9P6OQT60G5QtVAC2/iZicYGHy+nVe+w66e32boOVHPIb/KY//7V/rSwKo3PQpT15xP11a0m3jp2cFBrKIkDw==}
+  '@primeui/vue-scheduler@1.1.0':
+    resolution: {integrity: sha512-bmprT38u+PGyrukr3B9FpJLY3T5PSyvD5GuxJStaNsFaHVk78XneDz+CRUHKZM4BPb67nkkEK4zGbDYaaNfaLg==}
     peerDependencies:
-      vue: ^3.5
+      vue: '>=3.5.0'
 
   '@primeuix/forms@0.1.0':
     resolution: {integrity: sha512-LctcQidb+B5PuvAFWH24YH/SIzmHlOabLHpaTeGY/k51iBv1WyCp+5w9JMYuMB/BplSvV0ZGySxQVkN5Azr/aQ==}
@@ -4051,10 +4044,6 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@noble/ed25519@2.3.0': {}
-
-  '@noble/hashes@2.2.0': {}
-
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
       '@nodelib/fs.stat': 2.0.5
@@ -4661,29 +4650,26 @@ snapshots:
     dependencies:
       '@primeuix/utils': 0.8.0
 
-  '@primeui/license-manager@1.0.0':
-    dependencies:
-      '@noble/ed25519': 2.3.0
-      '@noble/hashes': 2.2.0
+  '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/scheduler-core@1.0.0':
+  '@primeui/scheduler-core@1.0.3':
     dependencies:
       '@internationalized/date': 3.12.2
       '@primeui/core': 1.0.0
-      '@primeui/scheduler-types': 1.0.0
+      '@primeui/scheduler-types': 1.0.1
 
-  '@primeui/scheduler-style@1.0.0': {}
+  '@primeui/scheduler-style@1.0.1': {}
 
-  '@primeui/scheduler-types@1.0.0':
+  '@primeui/scheduler-types@1.0.1':
     dependencies:
       '@primeui/core': 1.0.0
 
-  '@primeui/vue-scheduler@1.0.0(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-scheduler@1.1.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/license-manager': 1.0.0
-      '@primeui/scheduler-core': 1.0.0
-      '@primeui/scheduler-style': 1.0.0
-      '@primeui/scheduler-types': 1.0.0
+      '@primeui/license-manager': 1.1.0
+      '@primeui/scheduler-core': 1.0.3
+      '@primeui/scheduler-style': 1.0.1
+      '@primeui/scheduler-types': 1.0.1
       vue: 3.5.39(typescript@5.9.3)
 
   '@primeuix/forms@0.1.0':
@@ -4696,7 +4682,7 @@ snapshots:
 
   '@primeuix/styled@1.0.0':
     dependencies:
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/utils': 0.8.0
 
   '@primeuix/styles@3.0.0':
@@ -4717,7 +4703,7 @@ snapshots:
 
   '@primevue/core@5.0.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.0.0
       '@primeuix/utils': 0.8.0
       vue: 3.5.39(typescript@5.9.3)
@@ -6752,7 +6738,7 @@ snapshots:
   primevue@5.0.0(vue@3.5.39(typescript@5.9.3)):
     dependencies:
       '@primeicons/vue': 8.0.0(vue@3.5.39(typescript@5.9.3))
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/motion': 1.0.0
       '@primeuix/styled': 1.0.0
       '@primeuix/styles': 3.0.0

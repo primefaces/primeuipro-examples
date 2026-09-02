@@ -9,26 +9,26 @@ importers:
   .:
     dependencies:
       '@primeui/chart-style':
-        specifier: 1.0.0-rc.1
-        version: 1.0.0-rc.1
+        specifier: 1.0.1
+        version: 1.0.1
       '@primeui/license-manager':
-        specifier: ^1.0.0-rc.1
-        version: 1.0.0-rc.2
+        specifier: ^1.1.0
+        version: 1.1.0
       '@primeui/vue-chart':
-        specifier: 1.0.0-rc.1
-        version: 1.0.0-rc.1(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.1.0
+        version: 1.1.0(vue@3.5.39(typescript@5.9.3))
       '@primeuix/themes':
-        specifier: 3.0.0-rc.1
-        version: 3.0.0-rc.1
+        specifier: 3.0.0
+        version: 3.0.0
       nuxt:
         specifier: ^4.4.8
         version: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@vue/compiler-sfc@3.5.39)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(rollup-plugin-visualizer@7.0.1(rollup@4.62.2))(rollup@4.62.2)(srvx@0.11.22)(terser@5.49.0)(typescript@5.9.3)(vite@7.3.6(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.49.0)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(yaml@2.9.0)
       primeicons:
-        specifier: ^7.0.0
-        version: 7.0.0
+        specifier: ^8.0.0
+        version: 8.0.0
       primevue:
-        specifier: 5.0.0-rc.2
-        version: 5.0.0-rc.2(vue@3.5.39(typescript@5.9.3))
+        specifier: 5.0.0
+        version: 5.0.0(vue@3.5.39(typescript@5.9.3))
       vue:
         specifier: ^3.5.39
         version: 3.5.39(typescript@5.9.3)
@@ -441,9 +441,6 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
-
-  '@noble/ed25519@2.3.0':
-    resolution: {integrity: sha512-M7dvXL2B92/M7dw9+gzuydL8qn/jiqNHaoR3Q+cb1q1GHV7uwE17WCyFMG+Y+TZb5izcaXk5TdJRrDUxHXL78A==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -1008,67 +1005,92 @@ packages:
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
 
+  '@primeicons/core@8.0.0':
+    resolution: {integrity: sha512-vPif+sXxajXCSL2bmNBP0QYliJONVRgFVpCg9e7hGn7IG18JkMAm4fF5HVld1N4sDATkZQM7jKVxdZ8EK09Giw==}
+
   '@primeicons/core@8.0.0-rc.2':
     resolution: {integrity: sha512-rQhYUXJR8zlMXlmDJFzqEtWLg1yqut2+WmpSiqESgI93A9+eqmNkmPrkO+GmkZQ9KGmvGXuXrylfvKlAhBaq3w==}
+
+  '@primeicons/vue@8.0.0':
+    resolution: {integrity: sha512-sIqk+kZB9Bn0FqODjDAnNvRXY4Ypky2TInY/oIC3aAJOud1A3FoKruMC8IwiRDz1uHzxYnQqWwtFsfZAgC7qXQ==}
+    peerDependencies:
+      vue: ^3
 
   '@primeicons/vue@8.0.0-rc.2':
     resolution: {integrity: sha512-/l6BNWQyG2wycvJ/GNLvl6v3t0nhTSQSF0jL/zkIFXnjeJsAtV28oegl7q7D714OFTTW5ZJH+wtjqgmFsIf+Vg==}
     peerDependencies:
       vue: ^3
 
-  '@primeui/chart-core@1.0.0-rc.1':
-    resolution: {integrity: sha512-98VuYkL28AiL29vsmuIOuzPwpyslRgO7b/uqRuD88m4E02StKi4yOKNBUZ70Vom/DuQjyLeCiDZCIT4C3TbVdw==}
+  '@primeui/chart-core@1.0.3':
+    resolution: {integrity: sha512-0wDlundhntW0/PCbgNHphlW8oRqCGy9aJS0PXRqmfhAe9e/e5lhghAO/DVa6U3Ky86WCeHA4YcORSS5RoT4v6w==}
 
-  '@primeui/chart-style@1.0.0-rc.1':
-    resolution: {integrity: sha512-JFs36uebwotrMnEsV5hkgqdK7tWYPV4NUjKMXsPgXDvNm7vuC++N3R438N58v5/gh6uW2RRxdQ8sEpDAZ/WELQ==}
+  '@primeui/chart-style@1.0.1':
+    resolution: {integrity: sha512-dPI8BXMncN4ET5juS719Bx73X08BX83ZaZlQ1T2YvseQcuTdaTrMQPoJrpGdg0mKLAIxvQHlgsLkxSgRVh1UMQ==}
 
-  '@primeui/chart-types@1.0.0-rc.1':
-    resolution: {integrity: sha512-ZllGuTmfp8PHdFZ8t6EB9r8+HdKApEFbV7shNvHndBAqtEnoMcCvYungncQUG78b0tDHeZjVE55pZM7PPF3wRQ==}
+  '@primeui/chart-types@1.0.1':
+    resolution: {integrity: sha512-xnx2FFRAd5IIS3CzMx9yYere7Sz93zH9J0nn0FH3aGh/e++QgCb+A7sUsYUzDwbeeYns6LwFYvx4u+RZy5eBfQ==}
 
-  '@primeui/core@1.0.0-rc.1':
-    resolution: {integrity: sha512-p+B/Wg0JAqgY4xRDqGjDEPQdlo/vidj2PEhWWfBi60hBDVnxugLwWq9+dFaHK2Fdd+ziVz6B6JiIO7W97wVxTQ==}
+  '@primeui/core@1.0.0':
+    resolution: {integrity: sha512-3y2Se+duGkvH7ue5OVQc/qJRovgQMK97rWBiDRg1Ms/ShnjiKQSJt+X+GImWhyMk0r95c4ISQzS42fZNbzbZ5g==}
 
-  '@primeui/license-manager@1.0.0-rc.2':
-    resolution: {integrity: sha512-v85A+rsv+lNmfLjA7puZjaGHui+OTMDFMy9jmORHo1E0g+HOCewsLL7JXi8uI4BC2NtOdjbg4WFwCRi8soEw4g==}
+  '@primeui/license-manager@1.1.0':
+    resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/vue-chart@1.0.0-rc.1':
-    resolution: {integrity: sha512-Wul3nFgXmb3aFofhUkyub7oPVkydwas+fjQMPO9/op37BrYyen43Mh8svxNpUBORYCs9k46xXXIra4T0EH8xxA==}
+  '@primeui/vue-chart@1.1.0':
+    resolution: {integrity: sha512-tpAtqMNbUDdGHaKehU8Mstd7lvJbPWZne4FKkokVT6EC+WSg4PLVSHp+6M6w0ZOMznB1vaWb71arzqEvcfDbqg==}
     peerDependencies:
-      vue: ^3.5
+      vue: '>=3.5.0'
 
   '@primeuix/forms@0.1.0':
     resolution: {integrity: sha512-LctcQidb+B5PuvAFWH24YH/SIzmHlOabLHpaTeGY/k51iBv1WyCp+5w9JMYuMB/BplSvV0ZGySxQVkN5Azr/aQ==}
+    engines: {node: '>=12.11.0'}
+
+  '@primeuix/motion@1.0.0':
+    resolution: {integrity: sha512-rqpFRKmUVp9BI3YQKdok0rLUwzYShXzuuxy72Kq74xYRV14eR+4+XrIXOdyVs7j7CYV0ajYowiRpJCrVgdrq6A==}
     engines: {node: '>=12.11.0'}
 
   '@primeuix/motion@1.0.0-rc.2':
     resolution: {integrity: sha512-Fzy//d8AY3q6FpQkSn+8SksIWdNhQ0IxHSjFpwPr3+BKf1R7zmPk/lvebkUP2MGSsWGH9MCiwa6GiDaUSrlemA==}
     engines: {node: '>=12.11.0'}
 
+  '@primeuix/styled@1.0.0':
+    resolution: {integrity: sha512-6SXoeQWwKswSqTv1ygaXNfY7otHo6Rb9mxbKJK5WF8adWlZ6CtwmlNfIP+p8cH/zGccsei/5Bu7IetXlMoZGjQ==}
+    engines: {node: '>=12.11.0'}
+
   '@primeuix/styled@1.0.0-rc.3':
     resolution: {integrity: sha512-OeKaUk7q6Tkpyr8RuFloQ9kWhEZMK3POENDjr8pgufZUnpz5aDjLW5Ls+bMCVlTPPw1Ae++VtSuadxlxtyrxIg==}
     engines: {node: '>=12.11.0'}
 
+  '@primeuix/styles@3.0.0':
+    resolution: {integrity: sha512-nFsG2V0kbn3Q/fr0EV0Lxy2cKeW1F+WFXyxWI1CxWAAXW34mTCLkDd6OFbN5dP9hrSJOVaeXWzTdoonh1sdklQ==}
+
   '@primeuix/styles@3.0.0-rc.1':
     resolution: {integrity: sha512-hqQVXTY73exs4Y7xXSsvVAI88DINShSX/Z2Xvuq22uRpEf9z99bgXnMr9NszZ/dT1TypN2kWg4GnEycDu7Rz8Q==}
 
-  '@primeuix/themes@3.0.0-rc.1':
-    resolution: {integrity: sha512-4/XKn2w/sLbsji2WFPdSDhAB17jLer/G+fvvl+Ruag5tp0xBFc78kOhPSDvpHEJwOfypP06yuwK+1VSa4eG2YQ==}
+  '@primeuix/themes@3.0.0':
+    resolution: {integrity: sha512-lNMOhorzu4vHRKbTDIU2/raS7/Z6Oyq2WXGfFDVhOwAIVDF4e7hCX75jlgfC7bo4D0Bl5f+oW5HPGZpG52r6lw==}
 
   '@primeuix/utils@0.6.4':
     resolution: {integrity: sha512-pZ5f+vj7wSzRhC7KoEQRU5fvYAe+RP9+m39CTscZ3UywCD1Y2o6Fe1rRgklMPSkzUcty2jzkA0zMYkiJBD1hgg==}
-    engines: {node: '>=12.11.0'}
-
-  '@primeuix/utils@0.7.2':
-    resolution: {integrity: sha512-pmEbSfP0Phf9W9RweiM66zXnkn73ZeKyYINElbX3uZ2+stzzaba2svLAl3B1pHVcRw5t43O0VciaGe4ye2EXKw==}
     engines: {node: '>=12.11.0'}
 
   '@primeuix/utils@0.8.0-rc.2':
     resolution: {integrity: sha512-RNiI/sXhixasb45aRF4/iKvhryQIvXgO0xuShY0GA4HdMidrWwN+re9LI2xt1az8BwYdL3ao5tW/WMi8Pyx/wA==}
     engines: {node: '>=12.11.0'}
 
+  '@primeuix/utils@0.8.1':
+    resolution: {integrity: sha512-tMtdkSUEl8/6Lc5iNOp7zXMFKJGLyf7mxvS/Hf5GzHVfa2dvsnVmEn0I/i3+80oEmnsVlHhr9+8aM5cKw7vbHA==}
+    engines: {node: '>=12.11.0'}
+
   '@primevue/auto-import-resolver@5.0.0-rc.2':
     resolution: {integrity: sha512-IEA4o9MjiHt/Eenp/GoSW7Rg44nX/rdyfwloKblnftKWOmwGDivNQk8YcVzKpg6Jq44A5gIpmUvY9zgH+jtA8Q==}
     engines: {node: '>=12.11.0'}
+
+  '@primevue/core@5.0.0':
+    resolution: {integrity: sha512-VGw1a5m3bSHosAQScg7huvD8ZFQ4cfltmbIuOSx7gsMS2NnYno9BCIq7O2L2H3zmB0pBLfcpdawb3EPeg1LIxw==}
+    engines: {node: '>=12.11.0'}
+    peerDependencies:
+      vue: ^3.5.0
 
   '@primevue/core@5.0.0-rc.2':
     resolution: {integrity: sha512-JGVc7hmss8THT7XgKpSqh6xx1CvWFn/zzhL/1Q+IsaIK4GNXfE2bkaaPn2wOr2zTc3PnjudP8i5C8mIP4N03lQ==}
@@ -1078,6 +1100,10 @@ packages:
 
   '@primevue/forms@5.0.0-rc.2':
     resolution: {integrity: sha512-2GPT/aGssESd3TqNobX+XlVAolnqykqdbXw9HaH1VWPCn0Kq6eMbkU3N8VTE7nDiwDVrpWkRq83kBgW6nLjS2w==}
+    engines: {node: '>=12.11.0'}
+
+  '@primevue/icons@5.0.0':
+    resolution: {integrity: sha512-DyrtQhmLRiIkldjm5jmuqiFeNN05n4VWd1sw4+WfJ0Zlb+5T4YASw6CGtCITPzHVYyx6XuuEMifruzc8OVpQrw==}
     engines: {node: '>=12.11.0'}
 
   '@primevue/icons@5.0.0-rc.2':
@@ -2895,8 +2921,12 @@ packages:
     resolution: {integrity: sha512-nODzvTiYVRGRqAOvE84Vk5JDPyyxsVk0/fbA/bq7RqlnhksGpset09XTxbpvLTIjoaF7K8Z8DG8yHtKGTPSYRw==}
     engines: {node: '>=20'}
 
-  primeicons@7.0.0:
-    resolution: {integrity: sha512-jK3Et9UzwzTsd6tzl2RmwrVY/b8raJ3QZLzoDACj+oTJ0oX7L9Hy+XnVwgo4QVKlKpnP/Ur13SXV/pVh4LzaDw==}
+  primeicons@8.0.0:
+    resolution: {integrity: sha512-eZGk+Mgb4fE+LkJi9LvllbnB4RVUF9kzmnLVnT3ZMY6stqKVh7TUJ0mFoMNIEgTnJSvhaGcJotDiSvtVvkHd7g==}
+
+  primevue@5.0.0:
+    resolution: {integrity: sha512-o0MtP6Dxa5QFZuskBWoiLD7aM/V6emqqJJnd+L2nNSfH4PrQsNpqSVPZODSdNJfKXAD9ekjTAJ+QyHycKCmF3Q==}
+    engines: {node: '>=12.11.0'}
 
   primevue@5.0.0-rc.2:
     resolution: {integrity: sha512-oyabUx7xQkL0CxURMLqCcHHQX+HwSEKq1IRjPLMUJ0++sETM4ZZhcy+wTp3Wf7Q8bRQ91RFaAEZR+uvgqtCMvA==}
@@ -4041,8 +4071,6 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@noble/ed25519@2.3.0': {}
-
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
       '@nodelib/fs.stat': 2.0.5
@@ -4635,9 +4663,19 @@ snapshots:
 
   '@poppinss/exception@1.2.3': {}
 
+  '@primeicons/core@8.0.0':
+    dependencies:
+      '@primeuix/utils': 0.8.1
+
   '@primeicons/core@8.0.0-rc.2':
     dependencies:
       '@primeuix/utils': 0.8.0-rc.2
+
+  '@primeicons/vue@8.0.0(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      '@primeicons/core': 8.0.0
+      '@primeuix/utils': 0.8.1
+      vue: 3.5.39(typescript@5.9.3)
 
   '@primeicons/vue@8.0.0-rc.2(vue@3.5.39(typescript@5.9.3))':
     dependencies:
@@ -4645,66 +4683,85 @@ snapshots:
       '@primeuix/utils': 0.8.0-rc.2
       vue: 3.5.39(typescript@5.9.3)
 
-  '@primeui/chart-core@1.0.0-rc.1':
+  '@primeui/chart-core@1.0.3':
     dependencies:
-      '@primeui/chart-types': 1.0.0-rc.1
-      '@primeui/core': 1.0.0-rc.1
+      '@primeui/chart-types': 1.0.1
+      '@primeui/core': 1.0.0
 
-  '@primeui/chart-style@1.0.0-rc.1': {}
+  '@primeui/chart-style@1.0.1': {}
 
-  '@primeui/chart-types@1.0.0-rc.1':
+  '@primeui/chart-types@1.0.1':
     dependencies:
-      '@primeui/core': 1.0.0-rc.1
+      '@primeui/core': 1.0.0
 
-  '@primeui/core@1.0.0-rc.1':
+  '@primeui/core@1.0.0':
     dependencies:
-      '@primeuix/utils': 0.7.2
+      '@primeuix/utils': 0.8.1
 
-  '@primeui/license-manager@1.0.0-rc.2':
-    dependencies:
-      '@noble/ed25519': 2.3.0
+  '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/vue-chart@1.0.0-rc.1(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-chart@1.1.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/chart-core': 1.0.0-rc.1
-      '@primeui/chart-types': 1.0.0-rc.1
-      '@primeui/license-manager': 1.0.0-rc.2
+      '@primeui/chart-core': 1.0.3
+      '@primeui/chart-style': 1.0.1
+      '@primeui/chart-types': 1.0.1
+      '@primeui/license-manager': 1.1.0
       vue: 3.5.39(typescript@5.9.3)
 
   '@primeuix/forms@0.1.0':
     dependencies:
       '@primeuix/utils': 0.6.4
 
+  '@primeuix/motion@1.0.0':
+    dependencies:
+      '@primeuix/utils': 0.8.1
+
   '@primeuix/motion@1.0.0-rc.2':
     dependencies:
       '@primeuix/utils': 0.8.0-rc.2
 
+  '@primeuix/styled@1.0.0':
+    dependencies:
+      '@primeui/license-manager': 1.1.0
+      '@primeuix/utils': 0.8.1
+
   '@primeuix/styled@1.0.0-rc.3':
     dependencies:
-      '@primeui/license-manager': 1.0.0-rc.2
+      '@primeui/license-manager': 1.1.0
       '@primeuix/utils': 0.8.0-rc.2
+
+  '@primeuix/styles@3.0.0':
+    dependencies:
+      '@primeuix/styled': 1.0.0
 
   '@primeuix/styles@3.0.0-rc.1':
     dependencies:
       '@primeuix/styled': 1.0.0-rc.3
 
-  '@primeuix/themes@3.0.0-rc.1':
+  '@primeuix/themes@3.0.0':
     dependencies:
-      '@primeuix/styled': 1.0.0-rc.3
+      '@primeuix/styled': 1.0.0
 
   '@primeuix/utils@0.6.4': {}
 
-  '@primeuix/utils@0.7.2': {}
-
   '@primeuix/utils@0.8.0-rc.2': {}
+
+  '@primeuix/utils@0.8.1': {}
 
   '@primevue/auto-import-resolver@5.0.0-rc.2':
     dependencies:
       '@primevue/metadata': 5.0.0-rc.2
 
+  '@primevue/core@5.0.0(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      '@primeui/license-manager': 1.1.0
+      '@primeuix/styled': 1.0.0
+      '@primeuix/utils': 0.8.1
+      vue: 3.5.39(typescript@5.9.3)
+
   '@primevue/core@5.0.0-rc.2(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/license-manager': 1.0.0-rc.2
+      '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.0.0-rc.3
       '@primeuix/utils': 0.8.0-rc.2
       vue: 3.5.39(typescript@5.9.3)
@@ -4714,6 +4771,13 @@ snapshots:
       '@primeuix/forms': 0.1.0
       '@primeuix/utils': 0.8.0-rc.2
       '@primevue/core': 5.0.0-rc.2(vue@3.5.39(typescript@5.9.3))
+    transitivePeerDependencies:
+      - vue
+
+  '@primevue/icons@5.0.0(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      '@primeuix/utils': 0.8.1
+      '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
     transitivePeerDependencies:
       - vue
 
@@ -6730,12 +6794,25 @@ snapshots:
 
   pretty-bytes@7.1.0: {}
 
-  primeicons@7.0.0: {}
+  primeicons@8.0.0: {}
+
+  primevue@5.0.0(vue@3.5.39(typescript@5.9.3)):
+    dependencies:
+      '@primeicons/vue': 8.0.0(vue@3.5.39(typescript@5.9.3))
+      '@primeui/license-manager': 1.1.0
+      '@primeuix/motion': 1.0.0
+      '@primeuix/styled': 1.0.0
+      '@primeuix/styles': 3.0.0
+      '@primeuix/utils': 0.8.1
+      '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
+      '@primevue/icons': 5.0.0(vue@3.5.39(typescript@5.9.3))
+    transitivePeerDependencies:
+      - vue
 
   primevue@5.0.0-rc.2(vue@3.5.39(typescript@5.9.3)):
     dependencies:
       '@primeicons/vue': 8.0.0-rc.2(vue@3.5.39(typescript@5.9.3))
-      '@primeui/license-manager': 1.0.0-rc.2
+      '@primeui/license-manager': 1.1.0
       '@primeuix/motion': 1.0.0-rc.2
       '@primeuix/styled': 1.0.0-rc.3
       '@primeuix/styles': 3.0.0-rc.1

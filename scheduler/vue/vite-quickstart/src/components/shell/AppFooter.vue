@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import Tag from 'primevue/tag';
 
-const schedulerVersion = '1.0.0';
+const schedulerVersion = '1.1.0';
 </script>
 
 <template>

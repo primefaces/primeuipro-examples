@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const taskBoardVersion = '1.0.0';
+const taskBoardVersion = '1.0.1';
 </script>
 
 <template>

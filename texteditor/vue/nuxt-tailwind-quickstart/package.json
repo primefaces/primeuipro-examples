@@ -12,10 +12,10 @@
         "postinstall": "nuxt prepare"
     },
     "dependencies": {
-        "@primeui/license-manager": "^1.0.0",
+        "@primeui/license-manager": "^1.1.0",
         "@primeicons/vue": "^8.0.0",
-        "@primeui/texteditor-style": "1.0.0",
-        "@primeui/vue-texteditor": "1.0.0",
+        "@primeui/texteditor-style": "1.0.1",
+        "@primeui/vue-texteditor": "1.0.1",
         "nuxt": "^4.4.8",
         "primeicons": "^8.0.0",
         "vue": "^3.5.39"

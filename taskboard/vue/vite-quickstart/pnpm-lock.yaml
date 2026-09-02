@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@primeui/license-manager':
-        specifier: ^1.0.0
-        version: 1.0.0
+        specifier: ^1.1.0
+        version: 1.1.0
       '@primeui/taskboard-style':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       '@primeui/vue-taskboard':
-        specifier: 1.0.0
-        version: 1.0.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.0.1
+        version: 1.0.1(vue@3.5.39(typescript@5.9.3))
       '@primeuix/themes':
         specifier: 3.0.0
         version: 3.0.0
@@ -243,13 +243,6 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@noble/ed25519@2.3.0':
-    resolution: {integrity: sha512-M7dvXL2B92/M7dw9+gzuydL8qn/jiqNHaoR3Q+cb1q1GHV7uwE17WCyFMG+Y+TZb5izcaXk5TdJRrDUxHXL78A==}
-
-  '@noble/hashes@2.2.0':
-    resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
-    engines: {node: '>= 20.19.0'}
-
   '@primeicons/core@8.0.0':
     resolution: {integrity: sha512-vPif+sXxajXCSL2bmNBP0QYliJONVRgFVpCg9e7hGn7IG18JkMAm4fF5HVld1N4sDATkZQM7jKVxdZ8EK09Giw==}
 
@@ -261,22 +254,22 @@ packages:
   '@primeui/core@1.0.0':
     resolution: {integrity: sha512-3y2Se+duGkvH7ue5OVQc/qJRovgQMK97rWBiDRg1Ms/ShnjiKQSJt+X+GImWhyMk0r95c4ISQzS42fZNbzbZ5g==}
 
-  '@primeui/license-manager@1.0.0':
-    resolution: {integrity: sha512-89J7r8cclEqoHVwjOX1adPcB/blFSocpzuYlzmd+6r0gxzg2Vd4jM54TKXt9/qwAT/kOv4vYnHKZ6hcP2GFtfA==}
+  '@primeui/license-manager@1.1.0':
+    resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/taskboard-core@1.0.0':
-    resolution: {integrity: sha512-0dVZdgHqJ1c0Ce0pRzC9sn9AV7iK3XsHVGz7IP8YtqSwmYwhI7+lqZ3TuLasPd6mLfeiLNB0ktW3Qn/qle1p1w==}
+  '@primeui/taskboard-core@1.0.3':
+    resolution: {integrity: sha512-MNdX+Qky/uBDxrlmBhDlLoF2p0NrPcbYo18xpZmS0ZJxRCUlFf8BTAUv8DzEY1QcK+xPycliBR7f1zLVpBytBA==}
 
-  '@primeui/taskboard-style@1.0.0':
-    resolution: {integrity: sha512-dFm4M3pWvgGHfcKk76qAPZNWWj3jWrOH5EkagJnCybdrOtWHAj5ZSNMCsPM8ATDomNMVCTlTuXsT1OxxXE7k8A==}
+  '@primeui/taskboard-style@1.0.1':
+    resolution: {integrity: sha512-oJPHDajbxEsSh+cYzN/2NI3pEMiQir7sTuTcT6iJbwYEEJhbf9RtD7JYynvr3tFmG9vuHPIeM6s13xnGgr3HzA==}
 
-  '@primeui/taskboard-types@1.0.0':
-    resolution: {integrity: sha512-xW16yhMYi9bMeUU+VYGT8ofDIyMEy6j/x+1Afly4SmQRHASedq0xXnWAxadWih2VT1Q/hmgpxUXjwzNRFbB6Dw==}
+  '@primeui/taskboard-types@1.0.1':
+    resolution: {integrity: sha512-ZiRR5g5fBWO2gyxMLnQnOAFTyPnbLwR4pSk4wY/3CU5GcO4mlORycZd10KFohP5SPdItYHXibQ24w+ZTz0ZSdQ==}
 
-  '@primeui/vue-taskboard@1.0.0':
-    resolution: {integrity: sha512-OL93CZdC57S4AZScmx4Qzk9WmTahwUdxIUdPpgoRsWwCUcdzXLCfiW3vi86syEd43LKn5nqmyCfT78EkKhLsRQ==}
+  '@primeui/vue-taskboard@1.0.1':
+    resolution: {integrity: sha512-2kP/BI0QJB3T4kw2CTx/O4DXFpSwAGwMp1dwUD+LcFe433UE+7h7JKjU/r7g7W74FT3VcBL8I368NgfBzi5NAQ==}
     peerDependencies:
-      vue: ^3.5
+      vue: '>=3.5.0'
 
   '@primeuix/motion@1.0.0':
     resolution: {integrity: sha512-rqpFRKmUVp9BI3YQKdok0rLUwzYShXzuuxy72Kq74xYRV14eR+4+XrIXOdyVs7j7CYV0ajYowiRpJCrVgdrq6A==}
@@ -924,10 +917,6 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@noble/ed25519@2.3.0': {}
-
-  '@noble/hashes@2.2.0': {}
-
   '@primeicons/core@8.0.0':
     dependencies:
       '@primeuix/utils': 0.8.0
@@ -942,28 +931,25 @@ snapshots:
     dependencies:
       '@primeuix/utils': 0.8.0
 
-  '@primeui/license-manager@1.0.0':
-    dependencies:
-      '@noble/ed25519': 2.3.0
-      '@noble/hashes': 2.2.0
+  '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/taskboard-core@1.0.0':
+  '@primeui/taskboard-core@1.0.3':
     dependencies:
       '@primeui/core': 1.0.0
-      '@primeui/taskboard-types': 1.0.0
+      '@primeui/taskboard-types': 1.0.1
 
-  '@primeui/taskboard-style@1.0.0': {}
+  '@primeui/taskboard-style@1.0.1': {}
 
-  '@primeui/taskboard-types@1.0.0':
+  '@primeui/taskboard-types@1.0.1':
     dependencies:
       '@primeui/core': 1.0.0
 
-  '@primeui/vue-taskboard@1.0.0(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-taskboard@1.0.1(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/license-manager': 1.0.0
-      '@primeui/taskboard-core': 1.0.0
-      '@primeui/taskboard-style': 1.0.0
-      '@primeui/taskboard-types': 1.0.0
+      '@primeui/license-manager': 1.1.0
+      '@primeui/taskboard-core': 1.0.3
+      '@primeui/taskboard-style': 1.0.1
+      '@primeui/taskboard-types': 1.0.1
       vue: 3.5.39(typescript@5.9.3)
 
   '@primeuix/motion@1.0.0':
@@ -972,7 +958,7 @@ snapshots:
 
   '@primeuix/styled@1.0.0':
     dependencies:
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/utils': 0.8.0
 
   '@primeuix/styles@3.0.0':
@@ -987,7 +973,7 @@ snapshots:
 
   '@primevue/core@5.0.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.0.0
       '@primeuix/utils': 0.8.0
       vue: 3.5.39(typescript@5.9.3)
@@ -1361,7 +1347,7 @@ snapshots:
   primevue@5.0.0(vue@3.5.39(typescript@5.9.3)):
     dependencies:
       '@primeicons/vue': 8.0.0(vue@3.5.39(typescript@5.9.3))
-      '@primeui/license-manager': 1.0.0
+      '@primeui/license-manager': 1.1.0
       '@primeuix/motion': 1.0.0
       '@primeuix/styled': 1.0.0
       '@primeuix/styles': 3.0.0
