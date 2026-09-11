@@ -52,7 +52,7 @@ To replace the example, update `src/App.vue`, then delete `src/demo/taskboard` w
 The TaskBoard UI parts in `src/components/primeui/taskboard` are copied into and owned by this application. Regenerate the complete PrimeOne set with:
 
 ```bash
-corepack pnpm dlx @primeui/cli add taskboard --library vue --ui primeone --output-dir ./src/components/primeui
+corepack pnpm dlx @primeui/cli add taskboard --framework vue --ui primeone --output-dir ./src/components/primeui
 ```
 
 TaskBoard structural styles, the PrimeOne theme, copied component styles, PrimeVue, and Aura are registered explicitly in `src/main.ts`.

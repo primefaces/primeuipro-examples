@@ -73,7 +73,7 @@ Replace `app/layouts/default.vue` with your application layout, then delete `app
 The TaskBoard UI parts in `app/components/primeui/taskboard` are copied into and owned by this application. Regenerate the complete Tailwind set with:
 
 ```bash
-corepack pnpm dlx @primeui/cli add taskboard --library vue --ui tailwind --output-dir ./app/components/primeui
+corepack pnpm dlx @primeui/cli add taskboard --framework vue --ui tailwind --output-dir ./app/components/primeui
 ```
 
 This quickstart keeps only the advanced card and standard column header used by its page. Tailwind scans their utility classes through the Nuxt Vite integration.

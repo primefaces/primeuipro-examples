@@ -66,7 +66,7 @@ Replace `app/layouts/default.vue` with your application layout, then delete `app
 The TaskBoard UI parts in `app/components/primeui/taskboard` were copied with the PrimeUI CLI and are owned by this application. Regenerate them with:
 
 ```bash
-corepack pnpm dlx @primeui/cli add taskboard --library vue --ui primeone --output-dir ./app/components/primeui
+corepack pnpm dlx @primeui/cli add taskboard --framework vue --ui primeone --output-dir ./app/components/primeui
 ```
 
 TaskBoard's structural styles, the PrimeOne theme, and copied component styles are registered in `nuxt.config.ts`. The same file configures PrimeVue with Aura and registers the PrimeVue component styles used by the example.
