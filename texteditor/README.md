@@ -2,7 +2,7 @@
 
 Quickstarts for building rich text editing experiences with PrimeUI Pro TextEditor.
 
-Read the [Vue TextEditor documentation](https://vue.primeuipro.dev/texteditor) or the [Angular TextEditor documentation](https://angular.primeuipro.dev/texteditor).
+Read the [Vue TextEditor documentation](https://vue.primeuipro.dev/texteditor), the [Angular TextEditor documentation](https://angular.primeuipro.dev/texteditor), or the [React TextEditor documentation](https://react.primeuipro.dev/texteditor).
 
 ## Vue Quickstarts
 
@@ -18,8 +18,9 @@ The default Vite and Nuxt quickstarts use PrimeOne UI parts with PrimeVue. The T
 - [Quickstart](./angular/quickstart) - PrimeOne toolbar parts with PrimeNG
 - [Tailwind quickstart](./angular/tailwind-quickstart) - Tailwind toolbar parts without PrimeNG
 
-## Planned Quickstarts
+## React Quickstarts
 
-React quickstarts will use [PrimeReact](https://primereact.org/). That directory remains a placeholder until runnable examples are added.
+- [Vite quickstart](./react/vite-quickstart) - PrimeOne toolbar parts with PrimeReact
+- [Vite + Tailwind quickstart](./react/vite-tailwind-quickstart) - Tailwind toolbar parts without PrimeReact
 
 [Return to all PrimeUI Pro examples](../README.md).
