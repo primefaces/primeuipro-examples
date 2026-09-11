@@ -28,5 +28,5 @@ import { ExternalLink } from '@primeicons/angular/external-link';
     `
 })
 export class AppFooter {
-    protected readonly texteditorVersion = '1.0.0';
+    protected readonly texteditorVersion = '1.0.1';
 }

@@ -15,11 +15,11 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@primeui/texteditor-style':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.0.2
+        version: 1.0.2
       '@primeui/vue-texteditor':
-        specifier: 1.0.1
-        version: 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.0.2
+        version: 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))
       '@primeuix/themes':
         specifier: 3.0.0
         version: 3.0.0
@@ -30,8 +30,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0
       primevue:
-        specifier: 5.0.0
-        version: 5.0.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 5.0.1
+        version: 5.0.1(vue@3.5.39(typescript@5.9.3))
       vue:
         specifier: ^3.5.39
         version: 3.5.39(typescript@5.9.3)
@@ -1022,20 +1022,20 @@ packages:
   '@primeui/license-manager@1.1.0':
     resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/texteditor-core@1.0.3':
-    resolution: {integrity: sha512-O55UFX+EKSKTScE1Sivkdk4Z6NY2kiy4rZTcwnDPEzJ2sbLm4MSEEAKyqYDWehUvWg6q5KHMWjpOUcx556m1WQ==}
+  '@primeui/texteditor-core@1.0.5':
+    resolution: {integrity: sha512-KNVTsiaJ2OS2iz71XPi6P7y2vkvygSbnyMplD7FbBF4r1TssLSSJcgw9dvXveOuuMErca8Grx/uhJnwg8UOSVw==}
 
-  '@primeui/texteditor-style@1.0.1':
-    resolution: {integrity: sha512-BW7oWldkM7S6GBO8/d8OQUPe2AyXeQ78LHwu/mtSXd6qDZko0bQLURGh0k7Vm3O71YQYmGqrDtmymkR5UQLVNw==}
+  '@primeui/texteditor-style@1.0.2':
+    resolution: {integrity: sha512-qhmR4BcCppxbmJKxTAlwLy/Ethl9USONkvfdtiohEA/7UiCZ8wS4jIVDLR9O/cx8IGVvEslXSAztnVlD6VKEsw==}
 
-  '@primeui/texteditor-types@1.0.1':
-    resolution: {integrity: sha512-0mCv8ozwyuQtXl+rymavWdns++cpYfZj3O422Py7IQdykB4+/NDdVk1cp45JQxgE4+yCBemr+023nUUsZDro7w==}
+  '@primeui/texteditor-types@1.0.2':
+    resolution: {integrity: sha512-zv1mZ0q5iVuCmHR6FgAE43tfMVr9njtxM3N7pwYeefJVsye2taKnuuHFaIcFCmcYumr97WOZZ7jOVqX6n4XuLQ==}
     peerDependencies:
       prosemirror-state: ^1.4.4
       prosemirror-view: ^1.41.7
 
-  '@primeui/vue-texteditor@1.0.1':
-    resolution: {integrity: sha512-T5s8gREp7IPftDHh8MgQLh1pJAJKUs/nmjn4iWsNX4rotcYUe0C9GXIPWDYzO0ILnP6Rv6Qco5n2CgTlZz4nOw==}
+  '@primeui/vue-texteditor@1.0.2':
+    resolution: {integrity: sha512-DeXZnUG9nSh6L8ukSS94Shj0i4kjiWaxPEA2kzG0v1WjDE8wrS+QI4Kz/1Yru4t2+0sEgCLNTCNk1NhFeK8syg==}
     peerDependencies:
       vue: '>=3.5.0'
 
@@ -1075,6 +1075,11 @@ packages:
     peerDependencies:
       vue: ^3.5.0
 
+  '@primevue/core@5.0.1':
+    resolution: {integrity: sha512-RrH5Hs4pnpvTiqwYT1PI1xWj3ARcMjVEd8fJlwHyr0HBZlB1stneCphx697uJZwZQ3LCE56HO+YKsNIWlTtA4w==}
+    peerDependencies:
+      vue: ^3.5.0
+
   '@primevue/forms@5.0.0':
     resolution: {integrity: sha512-rHMHDOaxNEzVF8Q5fF1VtzLeFX3ac4PdELvNBiWy7TMUM0Lnjz35bJ5hJNMCMqFldOHjmaDwXgjmpA6nC4BxwQ==}
     engines: {node: '>=12.11.0'}
@@ -1082,6 +1087,9 @@ packages:
   '@primevue/icons@5.0.0':
     resolution: {integrity: sha512-DyrtQhmLRiIkldjm5jmuqiFeNN05n4VWd1sw4+WfJ0Zlb+5T4YASw6CGtCITPzHVYyx6XuuEMifruzc8OVpQrw==}
     engines: {node: '>=12.11.0'}
+
+  '@primevue/icons@5.0.1':
+    resolution: {integrity: sha512-Vh/GmBGwTlhfey0NUXb89h7VvT4kh7QQIyOdPsii44VJOhFw5HnF3gDw58I7WEvkvHWNVinicMbCb7btLhaqEw==}
 
   '@primevue/metadata@5.0.0':
     resolution: {integrity: sha512-wOsEeI7JALdQY/gTc6TVINvm9XOEttTaKST4GGQP0+zkwpkoy53UNldYvVJ7f799W0puzsj7nOb5V06aydplyg==}
@@ -2904,6 +2912,9 @@ packages:
     resolution: {integrity: sha512-o0MtP6Dxa5QFZuskBWoiLD7aM/V6emqqJJnd+L2nNSfH4PrQsNpqSVPZODSdNJfKXAD9ekjTAJ+QyHycKCmF3Q==}
     engines: {node: '>=12.11.0'}
 
+  primevue@5.0.1:
+    resolution: {integrity: sha512-nnQmoerXzrDDIeVXw8Ve1JnIaDPapwN51tOf5s4saih69ocZNVs2U1nXmEdc0ajJwpTzh/Wr3lLbub5cyItQ2Q==}
+
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
 
@@ -4693,10 +4704,10 @@ snapshots:
 
   '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/texteditor-core@1.0.3':
+  '@primeui/texteditor-core@1.0.5':
     dependencies:
       '@primeui/core': 1.0.0
-      '@primeui/texteditor-types': 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
+      '@primeui/texteditor-types': 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
       prosemirror-commands: 1.7.1
       prosemirror-dropcursor: 1.8.3
       prosemirror-gapcursor: 1.4.1
@@ -4710,20 +4721,20 @@ snapshots:
       prosemirror-transform: 1.12.0
       prosemirror-view: 1.42.1
 
-  '@primeui/texteditor-style@1.0.1': {}
+  '@primeui/texteditor-style@1.0.2': {}
 
-  '@primeui/texteditor-types@1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)':
+  '@primeui/texteditor-types@1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)':
     dependencies:
       '@primeui/core': 1.0.0
       prosemirror-state: 1.4.4
       prosemirror-view: 1.42.1
 
-  '@primeui/vue-texteditor@1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-texteditor@1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
-      '@primeui/texteditor-core': 1.0.3
-      '@primeui/texteditor-style': 1.0.1
-      '@primeui/texteditor-types': 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
+      '@primeui/texteditor-core': 1.0.5
+      '@primeui/texteditor-style': 1.0.2
+      '@primeui/texteditor-types': 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
       vue: 3.5.39(typescript@5.9.3)
     transitivePeerDependencies:
       - prosemirror-state
@@ -4765,6 +4776,13 @@ snapshots:
       '@primeuix/utils': 0.8.0
       vue: 3.5.39(typescript@5.9.3)
 
+  '@primevue/core@5.0.1(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      '@primeui/license-manager': 1.1.0
+      '@primeuix/styled': 1.0.0
+      '@primeuix/utils': 0.8.0
+      vue: 3.5.39(typescript@5.9.3)
+
   '@primevue/forms@5.0.0(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeuix/forms': 0.1.0
@@ -4777,6 +4795,13 @@ snapshots:
     dependencies:
       '@primeuix/utils': 0.8.0
       '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
+    transitivePeerDependencies:
+      - vue
+
+  '@primevue/icons@5.0.1(vue@3.5.39(typescript@5.9.3))':
+    dependencies:
+      '@primeuix/utils': 0.8.0
+      '@primevue/core': 5.0.1(vue@3.5.39(typescript@5.9.3))
     transitivePeerDependencies:
       - vue
 
@@ -6800,6 +6825,19 @@ snapshots:
       '@primeuix/utils': 0.8.0
       '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
       '@primevue/icons': 5.0.0(vue@3.5.39(typescript@5.9.3))
+    transitivePeerDependencies:
+      - vue
+
+  primevue@5.0.1(vue@3.5.39(typescript@5.9.3)):
+    dependencies:
+      '@primeicons/vue': 8.0.0(vue@3.5.39(typescript@5.9.3))
+      '@primeui/license-manager': 1.1.0
+      '@primeuix/motion': 1.0.0
+      '@primeuix/styled': 1.0.0
+      '@primeuix/styles': 3.0.0
+      '@primeuix/utils': 0.8.0
+      '@primevue/core': 5.0.1(vue@3.5.39(typescript@5.9.3))
+      '@primevue/icons': 5.0.1(vue@3.5.39(typescript@5.9.3))
     transitivePeerDependencies:
       - vue
 

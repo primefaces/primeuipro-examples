@@ -33,11 +33,11 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))
       '@primeui/angular-chart':
-        specifier: ^1.0.0
-        version: 1.0.0(@angular/common@22.1.3(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))
-      '@primeui/chart-style':
         specifier: ^1.0.1
-        version: 1.0.1
+        version: 1.0.1(@angular/common@22.1.3(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))
+      '@primeui/chart-style':
+        specifier: ^1.0.2
+        version: 1.0.2
       '@primeui/license-manager':
         specifier: ^1.1.0
         version: 1.1.0
@@ -1065,20 +1065,20 @@ packages:
   '@primeicons/core@8.0.0':
     resolution: {integrity: sha512-vPif+sXxajXCSL2bmNBP0QYliJONVRgFVpCg9e7hGn7IG18JkMAm4fF5HVld1N4sDATkZQM7jKVxdZ8EK09Giw==}
 
-  '@primeui/angular-chart@1.0.0':
-    resolution: {integrity: sha512-VLpgc3MdBEeMxLTTeHSp/RJl2HEatxMAIzdHUkgXJTP7rqtNeykBu+3Gl40urMELHmdBBZe9lKqjdgV3KgafKQ==}
+  '@primeui/angular-chart@1.0.1':
+    resolution: {integrity: sha512-yp5GpJX2OWCHAGB/+yKT17AHToK51gmKif3Jebji98ffhAiMJNkI2aDUZVLu0b1EAhuuo/6EXg1R+pdrdhLmYg==}
     peerDependencies:
       '@angular/common': '>=20.0.0'
       '@angular/core': '>=20.0.0'
 
-  '@primeui/chart-core@1.0.3':
-    resolution: {integrity: sha512-0wDlundhntW0/PCbgNHphlW8oRqCGy9aJS0PXRqmfhAe9e/e5lhghAO/DVa6U3Ky86WCeHA4YcORSS5RoT4v6w==}
+  '@primeui/chart-core@1.0.5':
+    resolution: {integrity: sha512-2Frx75ww4jgSmEf165PrFWFPFSqtAokmTNRPZvEUi++TcSZ/f02dIQB18ZEFaVYboqj79MLu6Jc6ilLG3BKtzg==}
 
-  '@primeui/chart-style@1.0.1':
-    resolution: {integrity: sha512-dPI8BXMncN4ET5juS719Bx73X08BX83ZaZlQ1T2YvseQcuTdaTrMQPoJrpGdg0mKLAIxvQHlgsLkxSgRVh1UMQ==}
+  '@primeui/chart-style@1.0.2':
+    resolution: {integrity: sha512-UD9x0P2wNgDBBJklmZQpzD1JfgBtPTx1tAAbNg8ORTPoBezdtB+kLA1Skl90TsNZ8KmTWr1h9xgGtCj92FL+sg==}
 
-  '@primeui/chart-types@1.0.1':
-    resolution: {integrity: sha512-xnx2FFRAd5IIS3CzMx9yYere7Sz93zH9J0nn0FH3aGh/e++QgCb+A7sUsYUzDwbeeYns6LwFYvx4u+RZy5eBfQ==}
+  '@primeui/chart-types@1.0.3':
+    resolution: {integrity: sha512-hm8NjcGHjbs2z26OfnPxmrihNH6OrBBawmQ32pw/Y+JwfEKqKqWumRpS+NzkboFjdmiRLKEaHMvuyqXGXTftKw==}
 
   '@primeui/core@1.0.0':
     resolution: {integrity: sha512-3y2Se+duGkvH7ue5OVQc/qJRovgQMK97rWBiDRg1Ms/ShnjiKQSJt+X+GImWhyMk0r95c4ISQzS42fZNbzbZ5g==}
@@ -3249,24 +3249,24 @@ snapshots:
     dependencies:
       '@primeuix/utils': 0.8.1
 
-  '@primeui/angular-chart@1.0.0(@angular/common@22.1.3(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))':
+  '@primeui/angular-chart@1.0.1(@angular/common@22.1.3(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.1.3(@angular/core@22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.1.3(@angular/compiler@22.1.3)(rxjs@7.8.2)
-      '@primeui/chart-core': 1.0.3
-      '@primeui/chart-style': 1.0.1
-      '@primeui/chart-types': 1.0.1
+      '@primeui/chart-core': 1.0.5
+      '@primeui/chart-style': 1.0.2
+      '@primeui/chart-types': 1.0.3
       '@primeui/license-manager': 1.1.0
       tslib: 2.8.1
 
-  '@primeui/chart-core@1.0.3':
+  '@primeui/chart-core@1.0.5':
     dependencies:
-      '@primeui/chart-types': 1.0.1
+      '@primeui/chart-types': 1.0.3
       '@primeui/core': 1.0.0
 
-  '@primeui/chart-style@1.0.1': {}
+  '@primeui/chart-style@1.0.2': {}
 
-  '@primeui/chart-types@1.0.1':
+  '@primeui/chart-types@1.0.3':
     dependencies:
       '@primeui/core': 1.0.0
 

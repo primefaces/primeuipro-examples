@@ -28,5 +28,5 @@ import { ExternalLink } from '@primeicons/angular/external-link';
     `
 })
 export class AppFooter {
-    protected readonly schedulerVersion = '1.0.0';
+    protected readonly schedulerVersion = '1.0.1';
 }

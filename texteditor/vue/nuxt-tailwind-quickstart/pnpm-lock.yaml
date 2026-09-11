@@ -15,11 +15,11 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@primeui/texteditor-style':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.0.2
+        version: 1.0.2
       '@primeui/vue-texteditor':
-        specifier: 1.0.1
-        version: 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.0.2
+        version: 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))
       nuxt:
         specifier: ^4.4.8
         version: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@vue/compiler-sfc@3.5.39)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(rollup-plugin-visualizer@7.0.1(rollup@4.62.2))(rollup@4.62.2)(srvx@0.11.21)(terser@5.49.0)(typescript@5.9.3)(vite@7.3.6(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.49.0)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(yaml@2.9.0)
@@ -1009,20 +1009,20 @@ packages:
   '@primeui/license-manager@1.1.0':
     resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/texteditor-core@1.0.3':
-    resolution: {integrity: sha512-O55UFX+EKSKTScE1Sivkdk4Z6NY2kiy4rZTcwnDPEzJ2sbLm4MSEEAKyqYDWehUvWg6q5KHMWjpOUcx556m1WQ==}
+  '@primeui/texteditor-core@1.0.5':
+    resolution: {integrity: sha512-KNVTsiaJ2OS2iz71XPi6P7y2vkvygSbnyMplD7FbBF4r1TssLSSJcgw9dvXveOuuMErca8Grx/uhJnwg8UOSVw==}
 
-  '@primeui/texteditor-style@1.0.1':
-    resolution: {integrity: sha512-BW7oWldkM7S6GBO8/d8OQUPe2AyXeQ78LHwu/mtSXd6qDZko0bQLURGh0k7Vm3O71YQYmGqrDtmymkR5UQLVNw==}
+  '@primeui/texteditor-style@1.0.2':
+    resolution: {integrity: sha512-qhmR4BcCppxbmJKxTAlwLy/Ethl9USONkvfdtiohEA/7UiCZ8wS4jIVDLR9O/cx8IGVvEslXSAztnVlD6VKEsw==}
 
-  '@primeui/texteditor-types@1.0.1':
-    resolution: {integrity: sha512-0mCv8ozwyuQtXl+rymavWdns++cpYfZj3O422Py7IQdykB4+/NDdVk1cp45JQxgE4+yCBemr+023nUUsZDro7w==}
+  '@primeui/texteditor-types@1.0.2':
+    resolution: {integrity: sha512-zv1mZ0q5iVuCmHR6FgAE43tfMVr9njtxM3N7pwYeefJVsye2taKnuuHFaIcFCmcYumr97WOZZ7jOVqX6n4XuLQ==}
     peerDependencies:
       prosemirror-state: ^1.4.4
       prosemirror-view: ^1.41.7
 
-  '@primeui/vue-texteditor@1.0.1':
-    resolution: {integrity: sha512-T5s8gREp7IPftDHh8MgQLh1pJAJKUs/nmjn4iWsNX4rotcYUe0C9GXIPWDYzO0ILnP6Rv6Qco5n2CgTlZz4nOw==}
+  '@primeui/vue-texteditor@1.0.2':
+    resolution: {integrity: sha512-DeXZnUG9nSh6L8ukSS94Shj0i4kjiWaxPEA2kzG0v1WjDE8wrS+QI4Kz/1Yru4t2+0sEgCLNTCNk1NhFeK8syg==}
     peerDependencies:
       vue: '>=3.5.0'
 
@@ -4569,10 +4569,10 @@ snapshots:
 
   '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/texteditor-core@1.0.3':
+  '@primeui/texteditor-core@1.0.5':
     dependencies:
       '@primeui/core': 1.0.0
-      '@primeui/texteditor-types': 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
+      '@primeui/texteditor-types': 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
       prosemirror-commands: 1.7.1
       prosemirror-dropcursor: 1.8.3
       prosemirror-gapcursor: 1.4.1
@@ -4586,20 +4586,20 @@ snapshots:
       prosemirror-transform: 1.12.0
       prosemirror-view: 1.42.1
 
-  '@primeui/texteditor-style@1.0.1': {}
+  '@primeui/texteditor-style@1.0.2': {}
 
-  '@primeui/texteditor-types@1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)':
+  '@primeui/texteditor-types@1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)':
     dependencies:
       '@primeui/core': 1.0.0
       prosemirror-state: 1.4.4
       prosemirror-view: 1.42.1
 
-  '@primeui/vue-texteditor@1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-texteditor@1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
-      '@primeui/texteditor-core': 1.0.3
-      '@primeui/texteditor-style': 1.0.1
-      '@primeui/texteditor-types': 1.0.1(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
+      '@primeui/texteditor-core': 1.0.5
+      '@primeui/texteditor-style': 1.0.2
+      '@primeui/texteditor-types': 1.0.2(prosemirror-state@1.4.4)(prosemirror-view@1.42.1)
       vue: 3.5.39(typescript@5.9.3)
     transitivePeerDependencies:
       - prosemirror-state

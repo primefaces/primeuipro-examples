@@ -29,5 +29,5 @@ import { Tag } from 'primeng/tag';
     `
 })
 export class AppFooter {
-    protected readonly textEditorVersion = '1.0.0';
+    protected readonly textEditorVersion = '1.0.1';
 }

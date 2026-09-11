@@ -12,13 +12,13 @@
         "postinstall": "nuxt prepare"
     },
     "dependencies": {
-        "@primeui/chart-style": "1.0.1",
+        "@primeui/chart-style": "1.0.2",
         "@primeui/license-manager": "^1.1.0",
-        "@primeui/vue-chart": "1.1.0",
+        "@primeui/vue-chart": "1.1.1",
         "@primeuix/themes": "3.0.0",
         "nuxt": "^4.4.8",
         "primeicons": "^8.0.0",
-        "primevue": "5.0.0",
+        "primevue": "5.0.1",
         "vue": "^3.5.39"
     },
     "devDependencies": {

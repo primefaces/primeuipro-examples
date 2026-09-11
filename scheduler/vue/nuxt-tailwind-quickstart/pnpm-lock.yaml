@@ -12,11 +12,11 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@primeui/scheduler-style':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.0.2
+        version: 1.0.2
       '@primeui/vue-scheduler':
-        specifier: 1.1.0
-        version: 1.1.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.1.1
+        version: 1.1.1(vue@3.5.39(typescript@5.9.3))
       nuxt:
         specifier: ^4.4.8
         version: 4.4.8(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.7))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.7))(@parcel/watcher@2.5.6)(@vue/compiler-sfc@3.5.39)(cac@6.7.14)(db0@0.3.4)(esbuild@0.28.1)(ioredis@5.11.1)(lightningcss@1.32.0)(magicast@0.5.3)(rollup-plugin-visualizer@7.0.1(rollup@4.62.2))(rollup@4.62.2)(srvx@0.11.21)(terser@5.49.0)(typescript@5.9.3)(vite@7.3.6(jiti@2.7.0)(lightningcss@1.32.0)(terser@5.49.0)(yaml@2.9.0))(vue-tsc@3.3.7(typescript@5.9.3))(yaml@2.9.0)
@@ -1001,17 +1001,17 @@ packages:
   '@primeui/license-manager@1.1.0':
     resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/scheduler-core@1.0.3':
-    resolution: {integrity: sha512-LslUHIhi1TtbzCVJv/mycQl1INA+tyiTSln36wO5H22Q6nJZvgLkxsZx96q/Bqg1LC++zeDGrSIbTmSHGM1YiQ==}
+  '@primeui/scheduler-core@1.0.5':
+    resolution: {integrity: sha512-XaSxFwsrE/Wnwx0+d4YXlZc06C0B7GlQAFQBvErrB48ego3ZlmpGAkMPgCfgKKE774/5KEgoRLoUx5fdzA1u7A==}
 
-  '@primeui/scheduler-style@1.0.1':
-    resolution: {integrity: sha512-STBs1NePh6744G7/3lJijpEU7OFO57JIU+wvh1OmhlY3t6D0w8diy7g6YZ5BSK3CkoVOxCs45teGnULaOc60jw==}
+  '@primeui/scheduler-style@1.0.2':
+    resolution: {integrity: sha512-cB/hQUwxXshuCI1JwcD9QV7z/zfbGtNLtntZycNuFYozWp8TbwczCvJDxJ59SumHOd1OTTqb8OpkImAt+UcE/w==}
 
-  '@primeui/scheduler-types@1.0.1':
-    resolution: {integrity: sha512-8hJWOSo0J5rYXlsrAvbTBI3CY5zC2H95/wpLUV3sPZaa7N3uKNKDAteCq+/J/3MPP4XK1c6omvKBynmH05Wh0g==}
+  '@primeui/scheduler-types@1.0.2':
+    resolution: {integrity: sha512-DmhRWCRhTBlpEkVxuu19+2j6swvIk5Jpye4EHXEj2ukHWaINrqETrMZxMjD0W0h64WjnZD/wVVwzg0s0gqochA==}
 
-  '@primeui/vue-scheduler@1.1.0':
-    resolution: {integrity: sha512-bmprT38u+PGyrukr3B9FpJLY3T5PSyvD5GuxJStaNsFaHVk78XneDz+CRUHKZM4BPb67nkkEK4zGbDYaaNfaLg==}
+  '@primeui/vue-scheduler@1.1.1':
+    resolution: {integrity: sha512-LJimOTqfUS6R5Bds0Tnk3VyeoE526w+zEunc9bRxyZ7RUEhCXcT7NfMQByJn0X1UX+vAuGVicQio97Te6mps6g==}
     peerDependencies:
       vue: '>=3.5.0'
 
@@ -4510,24 +4510,24 @@ snapshots:
 
   '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/scheduler-core@1.0.3':
+  '@primeui/scheduler-core@1.0.5':
     dependencies:
       '@internationalized/date': 3.12.2
       '@primeui/core': 1.0.0
-      '@primeui/scheduler-types': 1.0.1
+      '@primeui/scheduler-types': 1.0.2
 
-  '@primeui/scheduler-style@1.0.1': {}
+  '@primeui/scheduler-style@1.0.2': {}
 
-  '@primeui/scheduler-types@1.0.1':
+  '@primeui/scheduler-types@1.0.2':
     dependencies:
       '@primeui/core': 1.0.0
 
-  '@primeui/vue-scheduler@1.1.0(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-scheduler@1.1.1(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
-      '@primeui/scheduler-core': 1.0.3
-      '@primeui/scheduler-style': 1.0.1
-      '@primeui/scheduler-types': 1.0.1
+      '@primeui/scheduler-core': 1.0.5
+      '@primeui/scheduler-style': 1.0.2
+      '@primeui/scheduler-types': 1.0.2
       vue: 3.5.39(typescript@5.9.3)
 
   '@primeuix/utils@0.8.0': {}

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const textEditorVersion = '1.0.1';
+const textEditorVersion = '1.0.2';
 </script>
 
 <template>

@@ -12,11 +12,11 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@primeui/taskboard-style':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.0.2
+        version: 1.0.2
       '@primeui/vue-taskboard':
-        specifier: 1.0.1
-        version: 1.0.1(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.0.2
+        version: 1.0.2(vue@3.5.39(typescript@5.9.3))
       primeicons:
         specifier: ^8.0.0
         version: 8.0.0
@@ -243,17 +243,17 @@ packages:
   '@primeui/license-manager@1.1.0':
     resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/taskboard-core@1.0.3':
-    resolution: {integrity: sha512-MNdX+Qky/uBDxrlmBhDlLoF2p0NrPcbYo18xpZmS0ZJxRCUlFf8BTAUv8DzEY1QcK+xPycliBR7f1zLVpBytBA==}
+  '@primeui/taskboard-core@1.0.5':
+    resolution: {integrity: sha512-S3b9HizIO9qCmv1lwZsrXmT7ZosIfH9M1EmPEID7qbX2hcv9BKD9xZh2WeaSwPR+StRjR1yNgQa17qPETR7dIg==}
 
-  '@primeui/taskboard-style@1.0.1':
-    resolution: {integrity: sha512-oJPHDajbxEsSh+cYzN/2NI3pEMiQir7sTuTcT6iJbwYEEJhbf9RtD7JYynvr3tFmG9vuHPIeM6s13xnGgr3HzA==}
+  '@primeui/taskboard-style@1.0.2':
+    resolution: {integrity: sha512-fm90+oqueB7D/N0gr7N6FkDhpQk917qpnzW0vnwOV7jBt1iZ1eGZRZYIwDWsR/GXd2lNYIaB61EgZjVyqAdY1Q==}
 
-  '@primeui/taskboard-types@1.0.1':
-    resolution: {integrity: sha512-ZiRR5g5fBWO2gyxMLnQnOAFTyPnbLwR4pSk4wY/3CU5GcO4mlORycZd10KFohP5SPdItYHXibQ24w+ZTz0ZSdQ==}
+  '@primeui/taskboard-types@1.0.2':
+    resolution: {integrity: sha512-7VtrPcWcD+gcn0pkc2M2+WWi9ZV+7h8U9m7dLbzIcRgJ9MasreD0vNOEph1U/p/5XCXC7w+dIGc2Foqj/b2mMw==}
 
-  '@primeui/vue-taskboard@1.0.1':
-    resolution: {integrity: sha512-2kP/BI0QJB3T4kw2CTx/O4DXFpSwAGwMp1dwUD+LcFe433UE+7h7JKjU/r7g7W74FT3VcBL8I368NgfBzi5NAQ==}
+  '@primeui/vue-taskboard@1.0.2':
+    resolution: {integrity: sha512-TXOmDq5Q7UvogpOOLSxLKTJcaq1EFTYhH8kNYTTxVJbiH7fTQNNmPqzbj/PWuFYCmHVG9BG3YM4TkTvF3iRrsg==}
     peerDependencies:
       vue: '>=3.5.0'
 
@@ -881,23 +881,23 @@ snapshots:
 
   '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/taskboard-core@1.0.3':
+  '@primeui/taskboard-core@1.0.5':
     dependencies:
       '@primeui/core': 1.0.0
-      '@primeui/taskboard-types': 1.0.1
+      '@primeui/taskboard-types': 1.0.2
 
-  '@primeui/taskboard-style@1.0.1': {}
+  '@primeui/taskboard-style@1.0.2': {}
 
-  '@primeui/taskboard-types@1.0.1':
+  '@primeui/taskboard-types@1.0.2':
     dependencies:
       '@primeui/core': 1.0.0
 
-  '@primeui/vue-taskboard@1.0.1(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-taskboard@1.0.2(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
-      '@primeui/taskboard-core': 1.0.3
-      '@primeui/taskboard-style': 1.0.1
-      '@primeui/taskboard-types': 1.0.1
+      '@primeui/taskboard-core': 1.0.5
+      '@primeui/taskboard-style': 1.0.2
+      '@primeui/taskboard-types': 1.0.2
       vue: 3.5.39(typescript@5.9.3)
 
   '@primeuix/utils@0.8.0': {}

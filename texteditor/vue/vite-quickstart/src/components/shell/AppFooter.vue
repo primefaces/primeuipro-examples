@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import Tag from 'primevue/tag';
 
-const textEditorVersion = '1.0.1';
+const textEditorVersion = '1.0.2';
 </script>
 
 <template>

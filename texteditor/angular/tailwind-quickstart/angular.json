@@ -27,6 +27,7 @@
                             }
                         ],
                         "styles": [
+                            "@primeui/texteditor-style/themes/default.css",
                             "@primeui/texteditor-style/style.css",
                             "src/styles.css"
                         ]

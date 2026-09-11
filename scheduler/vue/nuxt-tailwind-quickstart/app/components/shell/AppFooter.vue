@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const schedulerVersion = '1.1.0';
+const schedulerVersion = '1.1.1';
 </script>
 
 <template>

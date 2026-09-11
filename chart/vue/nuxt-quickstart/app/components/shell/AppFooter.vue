@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import Tag from 'primevue/tag';
 
-const chartVersion = '1.1.0';
+const chartVersion = '1.1.1';
 </script>
 
 <template>

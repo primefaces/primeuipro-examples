@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@primeui/chart-style':
-        specifier: 1.0.1
-        version: 1.0.1
+        specifier: 1.0.2
+        version: 1.0.2
       '@primeui/license-manager':
         specifier: ^1.1.0
         version: 1.1.0
       '@primeui/vue-chart':
-        specifier: 1.1.0
-        version: 1.1.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 1.1.1
+        version: 1.1.1(vue@3.5.39(typescript@5.9.3))
       '@primeuix/themes':
         specifier: 3.0.0
         version: 3.0.0
@@ -24,8 +24,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0
       primevue:
-        specifier: 5.0.0
-        version: 5.0.0(vue@3.5.39(typescript@5.9.3))
+        specifier: 5.0.1
+        version: 5.0.1(vue@3.5.39(typescript@5.9.3))
       vue:
         specifier: ^3.5.39
         version: 3.5.39(typescript@5.9.3)
@@ -251,14 +251,14 @@ packages:
     peerDependencies:
       vue: ^3
 
-  '@primeui/chart-core@1.0.3':
-    resolution: {integrity: sha512-0wDlundhntW0/PCbgNHphlW8oRqCGy9aJS0PXRqmfhAe9e/e5lhghAO/DVa6U3Ky86WCeHA4YcORSS5RoT4v6w==}
+  '@primeui/chart-core@1.0.5':
+    resolution: {integrity: sha512-2Frx75ww4jgSmEf165PrFWFPFSqtAokmTNRPZvEUi++TcSZ/f02dIQB18ZEFaVYboqj79MLu6Jc6ilLG3BKtzg==}
 
-  '@primeui/chart-style@1.0.1':
-    resolution: {integrity: sha512-dPI8BXMncN4ET5juS719Bx73X08BX83ZaZlQ1T2YvseQcuTdaTrMQPoJrpGdg0mKLAIxvQHlgsLkxSgRVh1UMQ==}
+  '@primeui/chart-style@1.0.2':
+    resolution: {integrity: sha512-UD9x0P2wNgDBBJklmZQpzD1JfgBtPTx1tAAbNg8ORTPoBezdtB+kLA1Skl90TsNZ8KmTWr1h9xgGtCj92FL+sg==}
 
-  '@primeui/chart-types@1.0.1':
-    resolution: {integrity: sha512-xnx2FFRAd5IIS3CzMx9yYere7Sz93zH9J0nn0FH3aGh/e++QgCb+A7sUsYUzDwbeeYns6LwFYvx4u+RZy5eBfQ==}
+  '@primeui/chart-types@1.0.3':
+    resolution: {integrity: sha512-hm8NjcGHjbs2z26OfnPxmrihNH6OrBBawmQ32pw/Y+JwfEKqKqWumRpS+NzkboFjdmiRLKEaHMvuyqXGXTftKw==}
 
   '@primeui/core@1.0.0':
     resolution: {integrity: sha512-3y2Se+duGkvH7ue5OVQc/qJRovgQMK97rWBiDRg1Ms/ShnjiKQSJt+X+GImWhyMk0r95c4ISQzS42fZNbzbZ5g==}
@@ -266,8 +266,8 @@ packages:
   '@primeui/license-manager@1.1.0':
     resolution: {integrity: sha512-irjhOGs6Xjwh1JhMyXtdUsYCsve6kBySZzDUhS/mWxsjwQm/wSN7oulyP/f5huJKdhZSzaN6rVApwpp4nDWE1g==}
 
-  '@primeui/vue-chart@1.1.0':
-    resolution: {integrity: sha512-tpAtqMNbUDdGHaKehU8Mstd7lvJbPWZne4FKkokVT6EC+WSg4PLVSHp+6M6w0ZOMznB1vaWb71arzqEvcfDbqg==}
+  '@primeui/vue-chart@1.1.1':
+    resolution: {integrity: sha512-7bS3Tc9jbE75Dl+QHK3S07oM+22rgyfp7ZaJlF9A0WmUqYVf7dfi//J/VAIrynhNOLOTQsKKcHx+2naVlgBs2A==}
     peerDependencies:
       vue: '>=3.5.0'
 
@@ -289,15 +289,13 @@ packages:
     resolution: {integrity: sha512-tMtdkSUEl8/6Lc5iNOp7zXMFKJGLyf7mxvS/Hf5GzHVfa2dvsnVmEn0I/i3+80oEmnsVlHhr9+8aM5cKw7vbHA==}
     engines: {node: '>=12.11.0'}
 
-  '@primevue/core@5.0.0':
-    resolution: {integrity: sha512-VGw1a5m3bSHosAQScg7huvD8ZFQ4cfltmbIuOSx7gsMS2NnYno9BCIq7O2L2H3zmB0pBLfcpdawb3EPeg1LIxw==}
-    engines: {node: '>=12.11.0'}
+  '@primevue/core@5.0.1':
+    resolution: {integrity: sha512-RrH5Hs4pnpvTiqwYT1PI1xWj3ARcMjVEd8fJlwHyr0HBZlB1stneCphx697uJZwZQ3LCE56HO+YKsNIWlTtA4w==}
     peerDependencies:
       vue: ^3.5.0
 
-  '@primevue/icons@5.0.0':
-    resolution: {integrity: sha512-DyrtQhmLRiIkldjm5jmuqiFeNN05n4VWd1sw4+WfJ0Zlb+5T4YASw6CGtCITPzHVYyx6XuuEMifruzc8OVpQrw==}
-    engines: {node: '>=12.11.0'}
+  '@primevue/icons@5.0.1':
+    resolution: {integrity: sha512-Vh/GmBGwTlhfey0NUXb89h7VvT4kh7QQIyOdPsii44VJOhFw5HnF3gDw58I7WEvkvHWNVinicMbCb7btLhaqEw==}
 
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
@@ -716,9 +714,8 @@ packages:
   primeicons@8.0.0:
     resolution: {integrity: sha512-eZGk+Mgb4fE+LkJi9LvllbnB4RVUF9kzmnLVnT3ZMY6stqKVh7TUJ0mFoMNIEgTnJSvhaGcJotDiSvtVvkHd7g==}
 
-  primevue@5.0.0:
-    resolution: {integrity: sha512-o0MtP6Dxa5QFZuskBWoiLD7aM/V6emqqJJnd+L2nNSfH4PrQsNpqSVPZODSdNJfKXAD9ekjTAJ+QyHycKCmF3Q==}
-    engines: {node: '>=12.11.0'}
+  primevue@5.0.1:
+    resolution: {integrity: sha512-nnQmoerXzrDDIeVXw8Ve1JnIaDPapwN51tOf5s4saih69ocZNVs2U1nXmEdc0ajJwpTzh/Wr3lLbub5cyItQ2Q==}
 
   rollup@4.62.2:
     resolution: {integrity: sha512-RFnrW4lhXA3s3eqHDZvN654g8OTjzRfqpIRJYczCGB6HzphckVAi/Qh4tbPUbRuDi7s1Llv8g/NspLkttY3gTA==}
@@ -927,14 +924,14 @@ snapshots:
       '@primeuix/utils': 0.8.1
       vue: 3.5.39(typescript@5.9.3)
 
-  '@primeui/chart-core@1.0.3':
+  '@primeui/chart-core@1.0.5':
     dependencies:
-      '@primeui/chart-types': 1.0.1
+      '@primeui/chart-types': 1.0.3
       '@primeui/core': 1.0.0
 
-  '@primeui/chart-style@1.0.1': {}
+  '@primeui/chart-style@1.0.2': {}
 
-  '@primeui/chart-types@1.0.1':
+  '@primeui/chart-types@1.0.3':
     dependencies:
       '@primeui/core': 1.0.0
 
@@ -944,11 +941,11 @@ snapshots:
 
   '@primeui/license-manager@1.1.0': {}
 
-  '@primeui/vue-chart@1.1.0(vue@3.5.39(typescript@5.9.3))':
+  '@primeui/vue-chart@1.1.1(vue@3.5.39(typescript@5.9.3))':
     dependencies:
-      '@primeui/chart-core': 1.0.3
-      '@primeui/chart-style': 1.0.1
-      '@primeui/chart-types': 1.0.1
+      '@primeui/chart-core': 1.0.5
+      '@primeui/chart-style': 1.0.2
+      '@primeui/chart-types': 1.0.3
       '@primeui/license-manager': 1.1.0
       vue: 3.5.39(typescript@5.9.3)
 
@@ -971,17 +968,17 @@ snapshots:
 
   '@primeuix/utils@0.8.1': {}
 
-  '@primevue/core@5.0.0(vue@3.5.39(typescript@5.9.3))':
+  '@primevue/core@5.0.1(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.0.0
       '@primeuix/utils': 0.8.1
       vue: 3.5.39(typescript@5.9.3)
 
-  '@primevue/icons@5.0.0(vue@3.5.39(typescript@5.9.3))':
+  '@primevue/icons@5.0.1(vue@3.5.39(typescript@5.9.3))':
     dependencies:
       '@primeuix/utils': 0.8.1
-      '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
+      '@primevue/core': 5.0.1(vue@3.5.39(typescript@5.9.3))
     transitivePeerDependencies:
       - vue
 
@@ -1344,7 +1341,7 @@ snapshots:
 
   primeicons@8.0.0: {}
 
-  primevue@5.0.0(vue@3.5.39(typescript@5.9.3)):
+  primevue@5.0.1(vue@3.5.39(typescript@5.9.3)):
     dependencies:
       '@primeicons/vue': 8.0.0(vue@3.5.39(typescript@5.9.3))
       '@primeui/license-manager': 1.1.0
@@ -1352,8 +1349,8 @@ snapshots:
       '@primeuix/styled': 1.0.0
       '@primeuix/styles': 3.0.0
       '@primeuix/utils': 0.8.1
-      '@primevue/core': 5.0.0(vue@3.5.39(typescript@5.9.3))
-      '@primevue/icons': 5.0.0(vue@3.5.39(typescript@5.9.3))
+      '@primevue/core': 5.0.1(vue@3.5.39(typescript@5.9.3))
+      '@primevue/icons': 5.0.1(vue@3.5.39(typescript@5.9.3))
     transitivePeerDependencies:
       - vue
 
