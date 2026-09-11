@@ -8,24 +8,25 @@ Each quickstart is a standalone application with one focused component example a
 
 | Component | Vue | React | Angular |
 | --- | --- | --- | --- |
-| [Scheduler](./scheduler) | [Vite](./scheduler/vue/vite-quickstart), [Nuxt](./scheduler/vue/nuxt-quickstart), [Vite + Tailwind](./scheduler/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./scheduler/vue/nuxt-tailwind-quickstart) | Planned | [Quickstart](./scheduler/angular/quickstart), [Tailwind](./scheduler/angular/tailwind-quickstart) |
-| [TextEditor](./texteditor) | [Vite](./texteditor/vue/vite-quickstart), [Nuxt](./texteditor/vue/nuxt-quickstart), [Vite + Tailwind](./texteditor/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./texteditor/vue/nuxt-tailwind-quickstart) | Planned | [Quickstart](./texteditor/angular/quickstart), [Tailwind](./texteditor/angular/tailwind-quickstart) |
-| [TaskBoard](./taskboard) | [Vite](./taskboard/vue/vite-quickstart), [Nuxt](./taskboard/vue/nuxt-quickstart), [Vite + Tailwind](./taskboard/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./taskboard/vue/nuxt-tailwind-quickstart) | Planned | [Quickstart](./taskboard/angular/quickstart), [Tailwind](./taskboard/angular/tailwind-quickstart) |
-| [Charts](./chart) | [Vite](./chart/vue/vite-quickstart), [Nuxt](./chart/vue/nuxt-quickstart) | Planned | [Quickstart](./chart/angular/quickstart) |
+| [Scheduler](./scheduler) | [Vite](./scheduler/vue/vite-quickstart), [Nuxt](./scheduler/vue/nuxt-quickstart), [Vite + Tailwind](./scheduler/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./scheduler/vue/nuxt-tailwind-quickstart) | [Vite](./scheduler/react/vite-quickstart), [Vite + Tailwind](./scheduler/react/vite-tailwind-quickstart) | [Quickstart](./scheduler/angular/quickstart), [Tailwind](./scheduler/angular/tailwind-quickstart) |
+| [TextEditor](./texteditor) | [Vite](./texteditor/vue/vite-quickstart), [Nuxt](./texteditor/vue/nuxt-quickstart), [Vite + Tailwind](./texteditor/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./texteditor/vue/nuxt-tailwind-quickstart) | [Vite](./texteditor/react/vite-quickstart), [Vite + Tailwind](./texteditor/react/vite-tailwind-quickstart) | [Quickstart](./texteditor/angular/quickstart), [Tailwind](./texteditor/angular/tailwind-quickstart) |
+| [TaskBoard](./taskboard) | [Vite](./taskboard/vue/vite-quickstart), [Nuxt](./taskboard/vue/nuxt-quickstart), [Vite + Tailwind](./taskboard/vue/vite-tailwind-quickstart), [Nuxt + Tailwind](./taskboard/vue/nuxt-tailwind-quickstart) | [Vite](./taskboard/react/vite-quickstart), [Vite + Tailwind](./taskboard/react/vite-tailwind-quickstart) | [Quickstart](./taskboard/angular/quickstart), [Tailwind](./taskboard/angular/tailwind-quickstart) |
+| [Charts](./chart) | [Vite](./chart/vue/vite-quickstart), [Nuxt](./chart/vue/nuxt-quickstart) | [Vite](./chart/react/vite-quickstart) | [Quickstart](./chart/angular/quickstart) |
 
-The React directories are placeholders for upcoming framework examples, and future React quickstarts will use [PrimeReact](https://primereact.org/) as their framework UI baseline. A folder is listed as available only when it contains a runnable application and its own README.
+A folder is listed as available only when it contains a runnable application and its own README.
 
 ## Documentation
 
 - [PrimeUI Pro](https://primeuipro.dev/) - product and framework overview
 - [PrimeUI Pro for Vue](https://vue.primeuipro.dev/) - Vue component documentation and live examples
 - [PrimeUI Pro for Angular](https://angular.primeuipro.dev/) - Angular component documentation and live examples
+- [PrimeUI Pro for React](https://react.primeuipro.dev/) - React component documentation and live examples
 - [PrimeReact](https://primereact.org/) - React component documentation and live examples
 - [PrimeNG](https://primeng.org/) - Angular component documentation and live examples
-- [Scheduler for Vue](https://vue.primeuipro.dev/scheduler) - [for Angular](https://angular.primeuipro.dev/scheduler)
-- [TextEditor for Vue](https://vue.primeuipro.dev/texteditor) - [for Angular](https://angular.primeuipro.dev/texteditor)
-- [TaskBoard for Vue](https://vue.primeuipro.dev/taskboard) - [for Angular](https://angular.primeuipro.dev/taskboard)
-- [Charts for Vue](https://vue.primeuipro.dev/charts) - [for Angular](https://angular.primeuipro.dev/charts)
+- [Scheduler for Vue](https://vue.primeuipro.dev/scheduler) - [for Angular](https://angular.primeuipro.dev/scheduler) - [for React](https://react.primeuipro.dev/scheduler)
+- [TextEditor for Vue](https://vue.primeuipro.dev/texteditor) - [for Angular](https://angular.primeuipro.dev/texteditor) - [for React](https://react.primeuipro.dev/texteditor)
+- [TaskBoard for Vue](https://vue.primeuipro.dev/taskboard) - [for Angular](https://angular.primeuipro.dev/taskboard) - [for React](https://react.primeuipro.dev/taskboard)
+- [Charts for Vue](https://vue.primeuipro.dev/charts) - [for Angular](https://angular.primeuipro.dev/charts) - [for React](https://react.primeuipro.dev/charts)
 
 ## Repository Structure
 
@@ -49,6 +50,13 @@ The Angular quickstart matrix is:
 ```text
 quickstart
 tailwind-quickstart
+```
+
+The React quickstart matrix is:
+
+```text
+vite-quickstart
+vite-tailwind-quickstart
 ```
 
 Angular ships a single official build tool, so its folders are named after the UI baseline rather than the bundler.
