@@ -1,0 +1,31 @@
+{
+    "name": "primeui-scheduler-react-vite-tailwind-quickstart",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "packageManager": "pnpm@10.18.2",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build",
+        "preview": "vite preview",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@primeicons/react": "^8.0.1",
+        "@primeui/license-manager": "^1.1.0",
+        "@primeui/react-scheduler": "1.0.0",
+        "@primeui/scheduler-style": "1.0.2",
+        "react": "^19.2.0",
+        "react-dom": "^19.2.0"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.1",
+        "@types/node": "^24.0.0",
+        "@types/react": "^19.2.0",
+        "@types/react-dom": "^19.2.0",
+        "@vitejs/plugin-react": "^5.1.0",
+        "tailwindcss": "^4.3.1",
+        "typescript": "^5.9.3",
+        "vite": "^7.3.6"
+    }
+}

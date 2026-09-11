@@ -2,7 +2,7 @@
 
 Quickstarts for building scheduling applications with PrimeUI Pro Scheduler.
 
-Read the [Vue Scheduler documentation](https://vue.primeuipro.dev/scheduler) or the [Angular Scheduler documentation](https://angular.primeuipro.dev/scheduler).
+Read the [Vue Scheduler documentation](https://vue.primeuipro.dev/scheduler), the [Angular Scheduler documentation](https://angular.primeuipro.dev/scheduler), or the [React Scheduler documentation](https://react.primeuipro.dev/scheduler).
 
 ## Vue Quickstarts
 
@@ -16,8 +16,9 @@ Read the [Vue Scheduler documentation](https://vue.primeuipro.dev/scheduler) or 
 - [Quickstart](./angular/quickstart) - PrimeOne UI parts, PrimeNG controls, and Month, Week, and Resource Timeline views
 - [Tailwind quickstart](./angular/tailwind-quickstart) - Tailwind UI parts and native controls without PrimeNG
 
-## Planned Quickstarts
+## React Quickstarts
 
-React quickstarts will use [PrimeReact](https://primereact.org/). That directory is a placeholder until runnable examples are added.
+- [Vite quickstart](./react/vite-quickstart) - PrimeOne UI parts, PrimeReact controls, and Month, Week, and Resource Timeline views
+- [Vite + Tailwind quickstart](./react/vite-tailwind-quickstart) - Tailwind UI parts and native controls without PrimeReact
 
 [Return to all PrimeUI Pro examples](../README.md).
